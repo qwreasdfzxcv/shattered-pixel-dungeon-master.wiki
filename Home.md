@@ -17,11 +17,11 @@
 ***
 
 ###  참고자료(오픈소스)
-[게임](https://github.com/00-Evan/shattered-pixel-dungeon.git)
+[게임](https://github.com/00-Evan/shattered-pixel-dungeon.git) - GPL3.0
 
-[php 웹 서버와 DB연동](https://github.com/qwreasdfzxcv/web-pixel-dungeon-akrasiac-apache-server.git)
+[php 웹 서버와 DB연동](https://github.com/qwreasdfzxcv/web-pixel-dungeon-akrasiac-apache-server.git) - Apache 2.0
 
-[Okhttp를 이용한 앱과 서버간 데이터 전송](https://github.com/qwreasdfzxcv/okhttp.git)
+[Okhttp를 이용한 앱과 서버간 데이터 전송](https://github.com/qwreasdfzxcv/okhttp.git) - Apache 2.0
 
 [로그인 기능](https://github.com/qwreasdfzxcv/login-basics.git)
 
