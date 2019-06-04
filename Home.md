@@ -23,6 +23,6 @@
 
 [Okhttp를 이용한 앱과 서버간 데이터 전송](https://github.com/qwreasdfzxcv/okhttp.git) - Apache 2.0
 
-[로그인 기능](https://github.com/qwreasdfzxcv/login-basics.git)
+[로그인 기능](https://github.com/qwreasdfzxcv/login-basics.git) - Apache 2.0
 
-[개발 가이드](https://github.com/qwreasdfzxcv/RoguelikeDevResources.git)
+[개발 가이드](https://github.com/qwreasdfzxcv/RoguelikeDevResources.git) - 라이선스 없음
