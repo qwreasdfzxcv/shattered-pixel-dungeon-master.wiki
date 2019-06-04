@@ -16,7 +16,7 @@
 
 ***
 
-###  참고자료(오픈소스)
+### 참고자료(오픈소스)
 [게임](https://github.com/00-Evan/shattered-pixel-dungeon.git) - GPL3.0
 
 [php 웹 서버와 DB연동](https://github.com/qwreasdfzxcv/web-pixel-dungeon-akrasiac-apache-server.git) - Apache 2.0
