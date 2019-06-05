@@ -9,8 +9,8 @@
 
 ### 개발환경
 
-안드로이드 스튜디오 & AVD : java
-아톰 : html, php
+* 안드로이드 스튜디오 & AVD : java
+* 아톰 : html, php
 
 ***
 
